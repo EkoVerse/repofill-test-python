@@ -1,6 +1,6 @@
-"""The starting point of My Tool."""
+"""The starting point of Café Notes."""
 
-NAME = "My Tool"
+NAME = "Café Notes"
 
 
 def greet(who: str = "world") -> str:

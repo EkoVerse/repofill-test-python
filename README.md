@@ -1,24 +1,12 @@
-<!-- repofill:remove-start -->
-# Python script template
+# Café Notes
 
-A small, tested Python project that sets itself up with [Repofill](https://repofill.ekoverse.in).
-
-**[➡️ Make my project](https://repofill.ekoverse.in/#t=EkoVerse/repofill-example-python)**
-
-Everything below this line is the README your own project will get.
-
----
-<!-- repofill:remove-end -->
-
-# My Tool
-
-{{ description }}
+Keeps "quick" notes & lists.
 
 ## Run it
 
 ```
 pip install .
-my-tool
+cafe-notes
 ```
 
 ## Test it
@@ -27,4 +15,4 @@ my-tool
 python -m unittest discover tests
 ```
 
-Made by {{ author }}. License: {{ license }}.
+Made by Asha Sharma. License: None.

@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
-from my_tool.main import NAME, greet  # noqa: E402
+from cafe_notes.main import NAME, greet  # noqa: E402
 
 
 class TestGreet(unittest.TestCase):

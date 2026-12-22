@@ -3,12 +3,12 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "my-tool"
+name = "cafe-notes"
 version = "0.1.0"
-description = "{{ description }}"
-authors = [{ name = "{{ author }}" }]
+description = "Keeps \"quick\" notes & lists."
+authors = [{ name = "Asha Sharma" }]
 readme = "README.md"
 requires-python = ">=3.9"
 
 [project.scripts]
-my-tool = "my_tool.main:main"
+cafe-notes = "cafe_notes.main:main"
